@@ -48,7 +48,7 @@ origem e destino e a reformulação dos indicadores.
     ├── resultados_kpis.txt            Saída de 04_resultados.sql, antes da simulação
     ├── evidencia_incremental.txt      Saída de 99_validacao.sql, após os três ciclos
     ├── imagens/                       Telas das DAGs e gráfico de sazonalidade
-    └── artigo/                        Artigo no padrão Unisales (.docx) e seu gerador
+    └── artigo/                        Artigo no padrão da revista Ciência na Prática (Unisales)
 ```
 
 ## Como executar
@@ -171,7 +171,4 @@ python docs/gerar_diagrama.py               # docs/modelo_estrela.png
 python docs/gerar_dicionario.py             # docs/dicionario_dados.md
 python docs/gerar_grafico_sazonalidade.py   # docs/imagens/sazonalidade_canal.png
 python docs/gerar_figuras_dag.py            # docs/imagens/dags_auxiliares.png
-python docs/artigo/gerar_artigo.py          # docs/artigo/*.docx
 ```
-
-`docs/capturar_telas.py` captura as telas das DAGs pelo navegador Edge.
